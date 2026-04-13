@@ -1,0 +1,16 @@
+<!-- checkout layout -->
+<div class="w-full mx-auto py-5 lg:py-8 px-2 lg:px-5 xl:px-16">
+  <a routerLink="/cart" class="text-gray-400 hover:text-323232 text-sm lg:text-base capitalize mb-2 block">Back To Cart</a>
+  <!-- information layout -->
+  <app-information *ngIf="activeStep === 'information'" (continue)="goToShipping()"></app-information>
+
+  <!-- shipping layout -->
+  <app-shipping *ngIf="activeStep === 'shipping'" (continue)="goToConfirm()"></app-shipping>
+
+  <!-- order confirmation layout -->
+  <app-confirm *ngIf="activeStep === 'confirm'" (back)="goBackToShipping()"
+    (back)="goBackToInformation()" (continue)="goToOrderPlaced()"></app-confirm>
+
+  <!-- order placed successfully -->
+  <app-order-placed *ngIf="activeStep === 'orderPlaced'"></app-order-placed>
+</div>

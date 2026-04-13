@@ -1,0 +1,28 @@
+<div class="w-full mx-auto py-5 lg:py-8 px-2 lg:px-5 xl:px-16">
+  <!-- title section -->
+  <div class="text-center">
+    <h1
+      class="text-lg/tight sm:text-xl/tight md:text-2xl/tight lg:text-3xl/tight 2xl:text-[45px]/tight capitalize font-normal text-323232">
+      Shop By Categories
+    </h1>
+    <p
+      class="text-9d9b9b font-normal text-sm/tight md:text-lg/tight lg:text-xl/tight 2xl:text-2xl/tight mt-0.5 md:mt-1">
+      Discover your favorites, all in one place</p>
+  </div>
+
+  <!-- Categories -->
+  <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2 sm:gap-3 lg:gap-4 mt-4 sm:mt-6 md:mt-8 lg:mt-10">
+    <div *ngFor="let items of categories">
+      <a [routerLink]="items.link">
+        <div
+          class="overflow-hidden rounded-lg transform transition-transform duration-300 hover:scale-105 hover:shadow-lg">
+          <img class="w-full h-full object-cover" [src]="items.src" [alt]="items.name">
+        </div>
+        <p
+          class="text-center text-323232 font-normal text-base lg:text-lg capitalize mt-0.5 md:mt-2 transition-opacity duration-300 hover:opacity-90">
+          {{ items.name }}
+        </p>
+      </a>
+    </div>
+  </div>
+</div>

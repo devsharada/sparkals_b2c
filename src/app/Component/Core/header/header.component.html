@@ -1,0 +1,250 @@
+<div class="sticky top-0 z-50 bg-white pt-2.5 pb-2.5 md:pb-0">
+  <div class="w-full mx-auto px-2 lg:px-5 xl:px-16">
+    <div class="flex items-center justify-between relative pb-2.5">
+      <!-- Logo -->
+      <a routerLink="/home">
+        <img class="w-36 sm:w-42 lg:w-56" src="/assets/images/home/logo.jpg" alt="brand logo">
+      </a>
+
+      <!-- search bar -->
+      <div
+        class="hidden md:flex items-center w-full md:max-w-sm lg:max-w-xl bg-white border border-bfb7b7 rounded-full px-[15px] py-[10px] space-x-3 focus-within:border-29b369 focus-within:shadow-lg focus-within:shadow-29b369/5 transition-all duration-200">
+        <!-- Search Icon -->
+        <button type="button" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+          <svg class="size-4 lg:size-5" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M19 19L14.657 14.657M14.657 14.657C15.3998 13.9141 15.9891 13.0322 16.3912 12.0615C16.7932 11.0909 17.0002 10.0506 17.0002 9C17.0002 7.9494 16.7932 6.90908 16.3912 5.93845C15.9891 4.96782 15.3998 4.08589 14.657 3.343C13.9141 2.60011 13.0321 2.01082 12.0615 1.60877C11.0909 1.20673 10.0506 0.999794 8.99996 0.999794C7.94936 0.999794 6.90905 1.20673 5.93842 1.60877C4.96779 2.01082 4.08585 2.60011 3.34296 3.343C1.84263 4.84333 0.999756 6.87821 0.999756 9C0.999756 11.1218 1.84263 13.1567 3.34296 14.657C4.84329 16.1573 6.87818 17.0002 8.99996 17.0002C11.1217 17.0002 13.1566 16.1573 14.657 14.657Z"
+              stroke="#29B369" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <!-- Input Field -->
+        <input type="text" placeholder="Search for Gemstone..."
+          class="flex-grow outline-none text-sm lg:text-base text-323232 placeholder-8d8989" />
+
+        <!-- Camera Icon -->
+        <button type="button" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+          <svg class="size-5 lg:size-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 16C13.6569 16 15 14.6569 15 13C15 11.3431 13.6569 10 12 10C10.3431 10 9 11.3431 9 13C9 14.6569 10.3431 16 12 16Z"
+              stroke="#29B369" stroke-width="1" />
+            <path
+              d="M2 13.364C2 10.299 2 8.767 2.749 7.667C3.07457 7.18899 3.49118 6.77986 3.975 6.463C4.695 5.99 5.597 5.821 6.978 5.761C7.637 5.761 8.204 5.271 8.333 4.636C8.43158 4.17087 8.68773 3.75404 9.05815 3.45595C9.42857 3.15787 9.89055 2.99681 10.366 3H13.634C14.622 3 15.473 3.685 15.667 4.636C15.796 5.271 16.363 5.761 17.022 5.761C18.402 5.821 19.304 5.991 20.025 6.463C20.51 6.781 20.927 7.19 21.251 7.667C22 8.767 22 10.299 22 13.364C22 16.429 22 17.96 21.251 19.061C20.9254 19.539 20.5088 19.9481 20.025 20.265C18.904 21 17.343 21 14.222 21H9.778C6.657 21 5.096 21 3.975 20.265C3.49144 19.9477 3.07517 19.5383 2.75 19.06C2.53274 18.7364 2.37274 18.3778 2.277 18M19 10H18"
+              stroke="#29B369" stroke-width="1" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <!-- Mic Icon -->
+        <button type="button" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+          <svg class="size-5 lg:size-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M11.8937 19.4897V22.716M11.9692 1.31143C14.6092 1.31143 17.0006 2.88515 17.0572 5.14457C17.1549 8.97772 18.0515 15.0549 12.0309 15.0549C6.01031 15.0549 6.84517 8.97772 6.94289 5.14457C6.99774 2.88515 9.32746 1.31143 11.9692 1.31143Z"
+              stroke="#29B369" stroke-linecap="round" stroke-linejoin="round" />
+            <path
+              d="M2.43433 12.1029C2.74804 16.2309 6.18347 19.4897 11.9366 19.4897C17.3366 19.4897 20.916 16.2223 21.5675 12.1012"
+              stroke="#29B369" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- MOBILE MENU TOGGLE -->
+      <div class="lg:hidden">
+        <button (click)="toggleMobileMenu()" class="p-1 border border-e1e1e17d rounded-md">
+          <svg class="w-5 sm:w-6" viewBox="0 0 26 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M2.1556 8.02968C1.40696 8.02968 0.800049 8.63661 0.800049 9.38523C0.800049 10.1339 1.40696 10.7408 2.1556 10.7408V8.02968ZM23.8445 10.7408C24.5931 10.7408 25.2 10.1339 25.2 9.38523C25.2 8.63661 24.5931 8.02968 23.8445 8.02968V10.7408ZM2.1556 15.2593C1.40696 15.2593 0.800049 15.8662 0.800049 16.6149C0.800049 17.3635 1.40696 17.9704 2.1556 17.9704V15.2593ZM23.8445 17.9704C24.5931 17.9704 25.2 17.3635 25.2 16.6149C25.2 15.8662 24.5931 15.2593 23.8445 15.2593V17.9704ZM2.1556 0.800049C1.40696 0.800049 0.800049 1.40696 0.800049 2.1556C0.800049 2.90425 1.40696 3.51116 2.1556 3.51116V0.800049ZM23.8445 3.51116C24.5931 3.51116 25.2 2.90425 25.2 2.1556C25.2 1.40696 24.5931 0.800049 23.8445 0.800049V3.51116ZM2.1556 10.7408H23.8445V8.02968H2.1556V10.7408ZM2.1556 17.9704H23.8445V15.2593H2.1556V17.9704ZM2.1556 3.51116H23.8445V0.800049H2.1556V3.51116Z"
+              fill="#141313" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Right side buttons -->
+      <div class="flex items-center justify-end gap-2 xl:gap-4">
+        <!-- wishlist icon -->
+        <a routerLink="/wishlist" class="relative hover:bg-efffe8 p-0.5 rounded-md">
+          <svg class="size-7 md:size-8 lg:size-9" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M53.7499 21.3455C53.7499 14.2781 48.0205 8.54883 40.9531 8.54883C36.3003 8.54883 32.2396 11.0403 29.9999 14.7538C27.76 11.0403 23.6995 8.54883 19.0466 8.54883C11.9792 8.54883 6.25 14.2781 6.25 21.3455C6.25 22.9611 6.562 24.5005 7.10825 25.9238C11.3396 38.0948 30 51.4507 30 51.4507C30 51.4507 48.6603 38.0948 52.8918 25.9238C53.438 24.5006 53.7499 22.9611 53.7499 21.3455Z"
+              stroke="#323232" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <!-- quantity -->
+          <div
+            class="absolute top-0 right-0 md:top-0 md:-right-1 size-3 md:size-5 rounded-full bg-29b369 flex items-center justify-center">
+            <p class="text-white font-semibold text-[9px] sm:text-[10px]">0</p>
+          </div>
+        </a>
+
+        <!-- user Login -->
+        <div class="relative">
+          <button (click)="openAuth('login')" class="cursor-pointer text-black hover:bg-efffe8 p-0.5 rounded-md group">
+            <svg class="size-7 md:size-8 lg:size-9" viewBox="0 0 42 43"
+              fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M21 7.65468C22.8565 7.65468 24.637 8.39218 25.9497 9.70493C27.2625 11.0177 28 12.7982 28 14.6547C28 16.5112 27.2625 18.2917 25.9497 19.6044C24.637 20.9172 22.8565 21.6547 21 21.6547C19.1435 21.6547 17.363 20.9172 16.0503 19.6044C14.7375 18.2917 14 16.5112 14 14.6547C14 12.7982 14.7375 11.0177 16.0503 9.70493C17.363 8.39218 19.1435 7.65468 21 7.65468ZM21 25.1547C28.735 25.1547 35 28.2872 35 32.1547V35.6547H7V32.1547C7 28.2872 13.265 25.1547 21 25.1547Z"
+                fill="#1E1E1E" stroke="#323232" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- cart icon -->
+        <a routerLink="/cart" class="relative hover:bg-efffe8 p-0.5 rounded-md">
+          <svg class="size-7 md:size-8 lg:size-9" viewBox="0 0 27 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 15L9 9.5C9 7.01472 11.0147 5 13.5 5V5C15.9853 5 18 7.01472 18 9.5L18 15" stroke="#323232"
+              stroke-linecap="round" />
+            <path
+              d="M4.22244 14.9508C4.35409 13.1954 4.41992 12.3177 4.99532 11.7839C5.57071 11.25 6.45088 11.25 8.21123 11.25H18.7888C20.5491 11.25 21.4293 11.25 22.0047 11.7839C22.5801 12.3177 22.6459 13.1954 22.7776 14.9508L23.4638 24.1004C23.5393 25.107 23.577 25.6103 23.2803 25.9302C22.9835 26.25 22.4788 26.25 21.4694 26.25H5.53062C4.5212 26.25 4.0165 26.25 3.71974 25.9302C3.42298 25.6103 3.46072 25.107 3.53622 24.1004L4.22244 14.9508Z"
+              stroke="black" />
+          </svg>
+          <!-- quantity -->
+          <div
+            class="absolute top-0 right-0 md:top-0 md:-right-1 size-3 md:size-5 rounded-full bg-29b369 flex items-center justify-center">
+            <p class="text-white font-semibold text-[9px] sm:text-[10px]">0</p>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- search bar -->
+    <div
+      class="flex items-center md:hidden w-full md:max-w-sm lg:max-w-xl bg-white border border-bfb7b7 rounded-full px-2.5 sm:px-[15px] py-1.5 sm:py-[10px] space-x-2 sm:space-x-3 focus-within:border-29b369 focus-within:shadow-lg focus-within:shadow-29b369/5 transition-all duration-200">
+      <!-- Search Icon -->
+      <button type="button" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+        <svg class="size-4 lg:size-5" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M19 19L14.657 14.657M14.657 14.657C15.3998 13.9141 15.9891 13.0322 16.3912 12.0615C16.7932 11.0909 17.0002 10.0506 17.0002 9C17.0002 7.9494 16.7932 6.90908 16.3912 5.93845C15.9891 4.96782 15.3998 4.08589 14.657 3.343C13.9141 2.60011 13.0321 2.01082 12.0615 1.60877C11.0909 1.20673 10.0506 0.999794 8.99996 0.999794C7.94936 0.999794 6.90905 1.20673 5.93842 1.60877C4.96779 2.01082 4.08585 2.60011 3.34296 3.343C1.84263 4.84333 0.999756 6.87821 0.999756 9C0.999756 11.1218 1.84263 13.1567 3.34296 14.657C4.84329 16.1573 6.87818 17.0002 8.99996 17.0002C11.1217 17.0002 13.1566 16.1573 14.657 14.657Z"
+            stroke="#29B369" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <!-- Input Field -->
+      <input type="text" placeholder="Search for Gemstone..."
+        class="flex-grow outline-none text-sm lg:text-base text-323232 placeholder-8d8989" />
+
+      <!-- Camera Icon -->
+      <button type="button" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+        <svg class="size-5 lg:size-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M12 16C13.6569 16 15 14.6569 15 13C15 11.3431 13.6569 10 12 10C10.3431 10 9 11.3431 9 13C9 14.6569 10.3431 16 12 16Z"
+            stroke="#29B369" stroke-width="1" />
+          <path
+            d="M2 13.364C2 10.299 2 8.767 2.749 7.667C3.07457 7.18899 3.49118 6.77986 3.975 6.463C4.695 5.99 5.597 5.821 6.978 5.761C7.637 5.761 8.204 5.271 8.333 4.636C8.43158 4.17087 8.68773 3.75404 9.05815 3.45595C9.42857 3.15787 9.89055 2.99681 10.366 3H13.634C14.622 3 15.473 3.685 15.667 4.636C15.796 5.271 16.363 5.761 17.022 5.761C18.402 5.821 19.304 5.991 20.025 6.463C20.51 6.781 20.927 7.19 21.251 7.667C22 8.767 22 10.299 22 13.364C22 16.429 22 17.96 21.251 19.061C20.9254 19.539 20.5088 19.9481 20.025 20.265C18.904 21 17.343 21 14.222 21H9.778C6.657 21 5.096 21 3.975 20.265C3.49144 19.9477 3.07517 19.5383 2.75 19.06C2.53274 18.7364 2.37274 18.3778 2.277 18M19 10H18"
+            stroke="#29B369" stroke-width="1" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <!-- Mic Icon -->
+      <button type="button" class="text-gray-500 hover:text-gray-700 cursor-pointer">
+        <svg class="size-5 lg:size-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M11.8937 19.4897V22.716M11.9692 1.31143C14.6092 1.31143 17.0006 2.88515 17.0572 5.14457C17.1549 8.97772 18.0515 15.0549 12.0309 15.0549C6.01031 15.0549 6.84517 8.97772 6.94289 5.14457C6.99774 2.88515 9.32746 1.31143 11.9692 1.31143Z"
+            stroke="#29B369" stroke-linecap="round" stroke-linejoin="round" />
+          <path
+            d="M2.43433 12.1029C2.74804 16.2309 6.18347 19.4897 11.9366 19.4897C17.3366 19.4897 20.916 16.2223 21.5675 12.1012"
+            stroke="#29B369" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- NAVIGATION (Desktop) -->
+    <ul class="hidden lg:flex justify-between gap-2 relative font-times">
+      <li *ngFor="let item of navItems" class="group cursor-pointer relative" (mouseenter)="showMenu(item.label)"
+        (mouseleave)="hideMenu()">
+
+        <a [routerLink]="item.path"
+          routerLinkActive="after:border-b-3 after:border-black after:block after:w-full after:mt-1"
+          [routerLinkActiveOptions]="{ exact: item.label === 'Home' }"
+          class="whitespace-nowrap capitalize text-[17px] xl:text-[19px] text-666464 font-normal font-times pt-1 pb-3.5 gap-x-1 xl:gap-x-2 flex items-center">
+          <img class="size-4 xl:size-5" [src]="item.src" [alt]="item.label">{{ item.label }}
+        </a>
+
+      </li>
+    </ul>
+  </div>
+
+  <!-- Desktop Mega Menu -->
+  <div *ngIf="hoveredMenu && hoveredMenu !== 'Home'" (mouseenter)="showMenu(hoveredMenu)" (mouseleave)="hideMenu()"
+    class="hidden md:flex absolute left-0 top-full w-full bg-white shadow-lg border-t border-gray-200 z-50 transition-opacity duration-300">
+
+    <div class="flex items-start w-full gap-4 mx-auto px-2 lg:px-5 xl:px-16 py-10">
+
+      <!-- Left Categories -->
+      <div class="w-1/5">
+        <ul class="flex flex-col space-y-3">
+          <li *ngFor="let category of categories; let i = index" (mouseenter)="setActiveCategory(i)"
+            [class.bg-efffe8]="activeCategoryIndex === i"
+            class="cursor-pointer rounded-[5px] text-center capitalize px-2 py-2.5 text-xl text-323232 hover:bg-efffe8 transition-colors font-normal font-times">
+            {{ category.title }}
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right Content -->
+      <div class="w-4/5 flex items-start border-l border-8d8989 transition-all duration-300">
+        <div class="mx-5 xl:mx-10 w-3/4 grid grid-cols-2 gap-4 transition-opacity duration-300"
+          [class.opacity-0]="!categories[activeCategoryIndex]" [class.opacity-100]="categories[activeCategoryIndex]">
+          <ng-container *ngIf="categories[activeCategoryIndex]">
+            <a *ngFor="let item of categories[activeCategoryIndex].items" [routerLink]="item.path"
+              class="flex items-center gap-2 px-2 py-2.5 rounded-[5px] transition-shadow cursor-pointer group hover:bg-efffe8">
+              <img [src]="item.image" [alt]="item.label" class="size-7 object-contain">
+              <p class="text-[19px] text-323232 font-normal font-times capitalize">{{ item.label }}</p>
+            </a>
+          </ng-container>
+        </div>
+        <div class="w-1/4">
+          <img class="w-full" src="/assets/images/home/all-stones1.png" alt="All Stones">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE OFFCANVAS -->
+  <div *ngIf="isMobileMenuOpen" class="lg:hidden">
+    <!-- Dark backdrop -->
+    <div class="fixed inset-0 bg-black/40 transition-opacity duration-300" *ngIf="isMobileMenuOpen"
+      (click)="toggleMobileMenu()" [class.opacity-100]="isMobileMenuOpen" [class.opacity-0]="!isMobileMenuOpen"></div>
+
+    <!-- Sidebar -->
+    <div
+      class="fixed top-0 left-0 h-full w-72 max-w-xs bg-white shadow-xl z-50 transform transition-transform duration-300 ease-in-out"
+      [class.translate-x-0]="isMobileMenuOpen" [class.translate-x-full]="!isMobileMenuOpen">
+      <!-- Close button -->
+      <button (click)="toggleMobileMenu()"
+        class="absolute top-2 right-4 text-gray-600 hover:text-black text-xl font-bold">✕</button>
+
+      <!-- Accordion Menu -->
+      <ul class="flex flex-col mt-8">
+        <li *ngFor="let cat of categories; let i = index" class="border-b border-gray-200">
+          <p (click)="toggleSubCategory(i)"
+            class="w-full cursor-pointer font-times text-left text-base px-4 py-2 flex justify-between items-center font-normal">
+            {{ cat.title }}
+            <span>
+              <!-- Minus -->
+              <svg *ngIf="isSubCategoryOpen(i)" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4" />
+              </svg>
+              <!-- Plus -->
+              <svg *ngIf="!isSubCategoryOpen(i)" xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+              </svg>
+            </span>
+          </p>
+
+          <!-- Sub items -->
+          <ul *ngIf="isSubCategoryOpen(i)" class="pl-6 pr-4 py-2 space-y-2 text-sm">
+            <li *ngFor="let item of cat.items">
+              <a [routerLink]="item.path" (click)="closeMenuOnLinkClick()"
+                class="flex items-center font-normal justify-start gap-1 py-1 text-gray-700 hover:text-29b369">
+                <img class="size-5 object-contain" [src]="item.image" [alt]="item.label">
+                {{ item.label }}
+              </a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+<app-auth [isOpen]="isAuthOpen" [activeTab]="activeAuthTab" (close)="closeAuth()"></app-auth>

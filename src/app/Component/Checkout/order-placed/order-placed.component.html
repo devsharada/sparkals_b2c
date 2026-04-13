@@ -1,0 +1,127 @@
+<div class="bg-efffe8 rounded-md w-full p-2 sm:p-4 lg:py-16 lg:px-30">
+  <div class="w-full bg-white rounded-md  py-6 md:py-8 xl:py-10 px-2 sm:px-2 lg:px-10">
+    <div class="md:flex items-start gap-2 sm:gap-2.5 md:gap-3">
+      <div class="w-full md:w-1/2">
+        <img class="size-16 lg:size-20 xl:size-25 mx-auto mb-2" src="/assets/images/home/success.gif" alt="success">
+        <h1 class="text-29b369 font-bold text-xl md:text-2xl lg:text-3xl xl:text-[40px]/normal capitalize mb-4">Thank
+          you for your purchase!</h1>
+        <p class="text-sm md:text-base xl:text-lg text-9d9d9d">We will process your order within 24 hours on working
+          days. You will receive an email when your order is shipped, along with a copy of your receipt.</p>
+
+        <div class="space-y-1 mt-4 text-9d9d9d">
+          <p class="text-323232 font-semibold text-base md:text-lg lg:text-xl mb-3">Billing Address</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Name : </span>John Doe</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Email : </span>abc&#64;gmail.com</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Phone No. : </span>+91 9087654321</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Address : </span>125, Dharamshala, Lane
+            4
+            New Delhi, 110059</p>
+        </div>
+        <div class="space-y-1 mt-4 text-9d9d9d">
+          <p class="text-323232 font-semibold text-base md:text-lg lg:text-xl mb-3">Shipping Address</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Name : </span>John Doe</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Email : </span>abc&#64;gmail.com</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Phone No. : </span>+91 9087654321</p>
+          <p class="text-sm lg:text-base"><span class="font-medium text-323232">Address : </span>125, Dharamshala, Lane
+            4
+            New Delhi, 110059</p>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 mt-4 md:mt-0">
+        <div class="h-4 rounded-full bg-[#ebebeb]">
+        </div>
+        <div class="bg-[#f5f5f5] mx-3 -mt-2 ">
+          <div class="p-2 md:p-4 xl:p-6">
+            <p
+              class="font-times font-semibold text-323232 text-center text-xl lg:text-2xl xl:text-3xl pb-3 2l:pb-4 border-b border-d3d3d3">
+              Order Summary</p>
+
+            <div class="sm:flex items-center justify-center py-2.5 xl:py-5 border-b-2 border-dashed border-d3d3d3">
+              <div class="flex gap-2 sm:block px-4">
+                <p class="text-gray-500 font-normal text-sm xl:text-base">Date : </p>
+                <p class="text-323232 text-sm xl:text-base font-medium">06 Oct, 2025</p>
+              </div>
+              <div class="flex gap-2 sm:block sm:border-x border-d3d3d3 px-4">
+                <p class="text-gray-500 font-normal text-sm xl:text-base">Order ID : </p>
+                <p class="text-323232 text-sm xl:text-base font-medium">2345678</p>
+              </div>
+              <div class="flex gap-2 sm:block px-4">
+                <p class="text-gray-500 font-normal text-sm xl:text-base">Payment Method : </p>
+                <p class="text-323232 text-sm xl:text-base font-medium">UPI</p>
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between -mt-12 relative">
+            <div class="size-5 xl:size-10 bg-white rounded-full absolute -left-5 top-0"></div>
+            <div class="size-5 xl:size-10 bg-white rounded-full absolute -right-5 top-0"></div>
+          </div>
+
+          <div class="px-2 md:px-4 xl:px-6 py-8">
+            <div *ngFor="let item of orderItems" class="flex items-start gap-2 lg:gap-4 py-4 border-b border-gray-300">
+              <div class="relative size-12 lg:size-14 xl:size-19">
+                <img class="size-full rounded-lg shadow-(--shadow1)" [src]="item.image" [alt]="item.name">
+                <div
+                  class="absolute -top-2 -right-1 size-4 sm:size-5 rounded-full bg-29b369 flex items-center justify-center">
+                  <p class="text-white font-semibold text-[9px] sm:text-[10px]">{{ item.quantity }}</p>
+                </div>
+              </div>
+              <div class="w-[calc(100%-54px)]">
+                <p
+                  class="font-times text-323232 font-normal text-base lg:text-lg flex items-center justify-between gap-2">
+                  <span class="block truncate w-[90%]">{{ item.name }}</span>
+                </p>
+                <p class="text-9d9d9d font-semibold text-sm mt-1"><span class="text-323232">SKU #:</span>{{ item.sku }}
+                </p>
+
+                <div class="flex items-center justify-between mt-1">
+                  <!-- Price -->
+                  <p
+                    class="whitespace-nowrap text-xs sm:text-[13px] md:text-base lg:text-[15px] xl:text-base font-normal text-323232">
+                    ₹ {{ item.price | number }}
+                  </p>
+                  <!-- product Total quantitywise-->
+                  <div
+                    class="whitespace-nowrap text-xs sm:text-[13px] md:text-lg lg:text-[15px] xl:text-base font-bold text-323232">
+                    ₹ {{ getItemTotal(item) | number }}
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="py-2">
+              <div class="space-y-1 border-b border-d3d3d3 pb-2">
+                <div class="flex items-center justify-between text-323232 font-medium text-xs sm:text-sm xl:text-base">
+                  <p>Subtotal</p>
+                  <p>₹ {{ getCartTotal() | number }}</p>
+                </div>
+                <div
+                  class="flex items-center justify-between text-[#6B6B6B] font-normal text-xs sm:text-sm xl:text-base">
+                  <p>Shipping</p>
+                  <p>₹ {{ shippingCharge | number }}</p>
+                </div>
+                <div
+                  class="flex items-center justify-between text-[#6B6B6B] font-normal text-xs sm:text-sm xl:text-base">
+                  <p>Tax</p>
+                  <p>₹ {{ tax | number }}</p>
+                </div>
+              </div>
+              <div
+                class="flex items-center justify-between text-323232 font-semibold text-base sm:text-lg xl:text-xl pt-2">
+                <p>Order Total</p>
+                <p>₹ {{ getFinalTotal() | number }}</p>
+              </div>
+            </div>
+          </div>
+          <div class="zigzag-shape" [ngStyle]="{
+    'width': '100%',
+    'height.px': height,
+    'clip-path': clipPath
+  }">
+          </div>
+        </div>
+      </div>
+    </div>
+    <a routerLink="/home" ng-reflect-router-link="/home"
+      class="mt-3 cursor-pointer block mx-auto xl:mt-6 w-max py-2 xl:py-3 px-5 my-3 font-times bg-gradient-to-r from-[#0AC05E] to-[#055A2C] text-white text-lg lg:text-xl rounded-md shadow hover:bg-gradient-to-r hover:from-[#fffffff] hover:to-[#ffffff] hover:text-29b369 border border-29b369 transition"
+      >Back To Home </a>
+  </div>
+</div>

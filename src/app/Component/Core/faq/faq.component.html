@@ -1,0 +1,24 @@
+<div class="w-full mx-auto py-5 lg:py-8 px-2 lg:px-5 xl:px-16">
+  <h1
+    class="mt-3 text-center capitalize text-141313 font-normal text-xl/tight sm:text-xl/tight md:text-2xl/tight lg:text-3xl/tight 2xl:text-[45px]/tight">
+    Frequently Asked Questions</h1>
+
+  <div class="w-full lg:w-2/3 mx-auto mt-6 lg:mt-12">
+   <div *ngFor="let faq of faqs; let i = index" class="mb-4 border border-d3d3d3 rounded-lg shadow-sm">
+    <button
+      (click)="toggle(i)"
+      class="w-full flex justify-between items-center p-2 lg:p-3 text-left font-medium text-sm md:text-base/relaxed lg:text-lg text-gray-800 hover:bg-gray-50 focus:outline-none rounded-lg"
+    >
+      {{ faq.q }}
+      <span class="ml-2 text-gray-500">
+        {{ activeIndex === i ? '−' : '+' }}
+      </span>
+    </button>
+
+    <div *ngIf="activeIndex === i" class="px-2 lg:px-3 pb-2 lg:pb-3 pt-2 text-323232 text-[13px] md:text-[15px] lg:text-[17px]">
+      {{ faq.a }}
+    </div>
+  </div>
+</div>
+
+<app-newsletter></app-newsletter>

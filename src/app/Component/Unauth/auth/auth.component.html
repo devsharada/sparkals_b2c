@@ -1,0 +1,26 @@
+<div *ngIf="isOpen" (click)="onClose()" class="fixed inset-0 z-50 flex items-center justify-center bg-black/40">
+  <div (click)="$event.stopPropagation()"
+    class="bg-ffeffd w-full max-w-4xl mx-auto rounded-lg shadow-lg relative overflow-hidden">
+
+    <!-- Close button -->
+    <button (click)="onClose()"
+      class="absolute top-1 right-1 text-gray-600 hover:text-black hover:bg-f4f4f4 px-2 py-1 rounded-md text-xl">
+      ✕
+    </button>
+
+    <div class="sm:flex items-stretch gap-2 sm:gap-2.5 md:gap-3 lg:gap-4 w-full p-5 lg:p-10">
+      <!-- Left side image -->
+      <div class="w-full hidden sm:block sm:w-1/2">
+        <img class="w-full h-full object-cover rounded-lg" src="/assets/images/home/gem-stones.jpg" alt="gemstone">
+      </div>
+
+      <!-- Right side (login / register forms) -->
+      <div class="w-full sm:w-1/2 flex flex-col justify-center">
+        <app-login *ngIf="activeTab === 'login'" (registerClick)="switchToRegister()" (verifyOtpClick)="switchToVerifyOtp()"></app-login>
+        <app-register *ngIf="activeTab === 'register'" (loginClick)="switchToLogin()" (verifyOtpClick)="switchToVerifyOtp()"></app-register>
+        <app-verify-otp *ngIf="activeTab === 'verifyOtp'" (registerClick)="switchToRegister()"></app-verify-otp>
+
+      </div>
+    </div>
+  </div>
+</div>

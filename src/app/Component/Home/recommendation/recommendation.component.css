@@ -1,0 +1,27 @@
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.02);
+  }
+}
+
+/* Base floating animation */
+.float-card {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Stagger delays */
+.delay-0 {
+  animation-delay: 0s;
+}
+.delay-1 {
+  animation-delay: 1s;
+}
+.delay-2 {
+  animation-delay: 2s;
+}
+.delay-3 {
+  animation-delay: 1.5s; /* custom if needed */
+}

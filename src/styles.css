@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Times New Roman";
+  src: url("/assets/fonts/timesnewroman.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+  @theme {
+    --color-d3d3d3: #d3d3d3;
+    --color-d9d9d9: #d9d9d9;
+    --color-29b369: #29B369;
+    --color-bfb7b7: #BFB7B7;
+    --color-8d8989: #8D8989;
+    --color-666464: #666464;
+    --color-efffe8: #EFFFE8;
+    --color-323232: #323232;
+    --color-9d9b9b: #9D9B9B;
+    --color-fcf0ff: #FCF0FF;
+    --color-b5efc3: #B5EFC3;
+    --color-bbbbbb: #bbbbbb;
+    --color-770b6d: #770B6D;
+    --color-f4f4f4: #f4f4f4;
+    --color-ffeffd: #FFEFFD;
+    --color-c58e03: #C58E03;
+    --color-868282: #868282;
+    --color-9e9999: #9e9999;
+    --color-656161: #656161;
+    --color-3c3b3b: #3C3B3B;
+    --color-2a82c4: #2a82c4;
+    --color-a8a8a8: #a8a8a8;
+    --color-9d9d9d: #9d9d9d;
+    --color-ec1c1c: #ec1c1c;
+    --color-6f6f6f: #6f6f6f;
+    --color-767676: #767676;
+    --color-c241b60d: #c241b60d;
+    --color-0000005e: #0000005E;
+    --color-00000069: #00000069;
+    --color-0000009e: #0000009E;
+
+    --font-times: "Times New Roman", Times, serif;
+    --font-nautigal: "The Nautigal", cursive;
+  }
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Times New Roman", Times, serif;
+}
+
+

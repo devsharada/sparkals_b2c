@@ -1,0 +1,74 @@
+/* Orbit container */
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 81%;
+  transform-origin: -135px 0%; /* orbit radius */
+  animation: orbit-pause 6s linear infinite;
+}
+
+/* Orbit animation with pause */
+@keyframes orbit-pause {
+  0% {
+    transform: rotate(var(--start-angle));
+  }
+  60% {
+    transform: rotate(calc(var(--start-angle) + 216deg));
+  }
+  80% {
+    transform: rotate(calc(var(--start-angle) + 216deg));
+  } /* pause */
+  100% {
+    transform: rotate(calc(var(--start-angle) + 360deg));
+  }
+}
+
+/* Gemstone wrapper for spin */
+.orbit .gemstone {
+  transform-origin: center;
+  animation: stone-pause 10s linear infinite; /* match orbit duration */
+}
+
+/* Stone spin keyframes (multiple spins during orbit time) */
+@keyframes stone-pause {
+  0% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(480deg);
+  } /* spins faster */
+  60% {
+    transform: rotate(1080deg);
+  } /* before pause */
+  80% {
+    transform: rotate(1080deg);
+  } /* hold during pause */
+  100% {
+    transform: rotate(1440deg);
+  } /* finish spin */
+}
+
+@media (max-width: 1280px) {
+  .orbit .gemstone {
+    width: 40px;
+    height: 40px;
+  }
+  .orbit {
+    transform-origin: -95px 0%;
+  }
+}
+@media (min-width: 1280px) and (max-width: 1535px) {
+  .orbit .gemstone {
+    width: 60px;
+    height: 60px;
+  }
+  .orbit {
+    transform-origin: -120px 0%;
+  }
+}
+@media (min-width: 1536px) {
+  .orbit .gemstone {
+    width: 85px;
+    height: 85px;
+  }
+}

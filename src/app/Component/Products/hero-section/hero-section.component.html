@@ -1,0 +1,29 @@
+<div class="w-full mx-auto px-2 lg:px-5 xl:px-16">
+  <!-- hero section -->
+   <img src="/assets/images/home/gemstone-bg1.png" alt="gemstone">
+</div>
+
+
+<div class="w-full mx-auto px-2 lg:px-5 xl:px-16 mt-3">
+  <app-breadcrumb [items]="[
+    { label: 'Home', url: '/home' },
+    { label: 'All Stone' },
+  ]">
+  </app-breadcrumb>
+
+  <div class="pb-5 lg:pb-6 pt-2">
+    <div class="w-full flex items-end justify-start gap-2 mb-3 lg:mb-7">
+      <h2 class="font-normal capitalize text-323232 text-sm sm:text-lg md:text-xl lg:text-2xl xl:text-4xl">
+        Gemstone</h2>
+      <p class="font-medium text-00000069 text-xs sm md:text-sm lg:text-base xl:text-lg">(201 results)</p>
+
+    </div>
+    <!-- filter vertically -->
+    <app-filter></app-filter>
+
+    <!-- all products -->
+    <app-all-products></app-all-products>
+
+  </div>
+</div>
+<app-features></app-features>
